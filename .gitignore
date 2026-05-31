@@ -1,0 +1,18 @@
+# 编译产物
+chat_server
+chat_client
+*.o
+
+# Python脚本（文档生成辅助工具）
+convert_to_docx.py
+fill_template*.py
+
+# 答辩准备文档（个人文档）
+答辩准备_*.docx
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
